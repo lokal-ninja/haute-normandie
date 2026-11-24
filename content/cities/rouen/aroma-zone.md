@@ -1,5 +1,5 @@
 ---
-title: "Aroma zone"
+title: "Aroma-Zone"
 url: /rouen/aroma-zone/
 shop: beauté
 ---
