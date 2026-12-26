@@ -7,5 +7,6 @@ city: Gonfreville-l'Orcher
 street: Rue Georges Brassens
 housenumber: "3"
 phone: ""
-opening_hours: Mo-Sa 10:00-12:00,14:00-19:00
+opening_hours: Mo-Sa 10:00-12:00,14:00-19:00; 2026 Dec 31 10:00-12:00,14:00-16:30;
+    2026 Dec 25 off; 2027 Jan 01 off
 website: ""

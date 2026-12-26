@@ -1,5 +1,5 @@
 ---
-title: "PrimaPrix"
+title: "Primaprix"
 url: /rouen/primaprix/
 shop: supermarché
 ---

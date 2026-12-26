@@ -1,5 +1,5 @@
 ---
-title: "Intermarche Super"
+title: "Intermarché Super"
 url: /canteleu/intermarche-super/
 shop: supermarché
 ---
